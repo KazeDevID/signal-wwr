@@ -1,0 +1,45 @@
+{
+  "name": "signal-wwr",
+  "version": "1.0.0",
+  "description": "Resilient Signal Protocol repository, session stabilizer, PN/LID lock manager, and key-store guard for whatsapp-web-ruby",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./types/index.d.ts",
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "signal-protocol",
+    "libsignal",
+    "whatsapp-web-ruby",
+    "baileys",
+    "e2ee"
+  ],
+  "author": "KazeDevID <mkzstyle31@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KazeDevID/signal-wwr.git"
+  },
+  "dependencies": {
+    "async-mutex": "^0.5.0",
+    "libsignal": "^6.0.0",
+    "lru-cache": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
